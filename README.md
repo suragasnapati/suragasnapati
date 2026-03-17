@@ -1,4 +1,4 @@
-## Hi there 👋
+## SURAGAS NAPATI
 
 <!--
 **suragasnapati/suragasnapati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
